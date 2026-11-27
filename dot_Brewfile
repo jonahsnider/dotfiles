@@ -134,8 +134,6 @@ brew "playwright-cli"
 brew "prettier"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
-# AI-powered command-line workflow tool for developers
-brew "qwen-code"
 # Develop and deploy code with zero configuration
 brew "railway"
 # Command-line interface for Sanity
