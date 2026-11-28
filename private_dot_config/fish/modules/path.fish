@@ -29,4 +29,7 @@ fish_add_path -g ~/.composer/vendor/bin
 # Sell Traces
 fish_add_path -g ~/.selltraces/bin
 
+# Kache
+fish_add_path -g ~/.local/lib/kache/shims
+
 alias san "$HOME/programming/sanity/cli/packages/@sanity/cli/bin/run.js"
