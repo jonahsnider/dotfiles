@@ -33,3 +33,13 @@ source $modules_dir/prompt.fish
 {{- if joinPath .chezmoi.homeDir "programming/sanity/mise-config/shell-hooks/loaded.fish" | lstat }}
 test -f "{{ .chezmoi.homeDir }}/programming/sanity/mise-config/shell-hooks/loaded.fish"; and source "{{ .chezmoi.homeDir }}/programming/sanity/mise-config/shell-hooks/loaded.fish"
 {{- end }}
+
+# Kache shims need to take precedence over the paths added during startup.
+fish_add_path --path --move ~/.local/lib/kache/shims
+{{ if and (eq .chezmoi.os "darwin") (eq .chezmoi.arch "arm64") -}}
+if test -z "$CARGO_TARGET_AARCH64_APPLE_DARWIN_RUNNER"
+    set -gx CARGO_TARGET_AARCH64_APPLE_DARWIN_RUNNER 'kache test-runner'
+else
+    set -gx CARGO_TARGET_AARCH64_APPLE_DARWIN_RUNNER $CARGO_TARGET_AARCH64_APPLE_DARWIN_RUNNER
+end
+{{ end -}}
