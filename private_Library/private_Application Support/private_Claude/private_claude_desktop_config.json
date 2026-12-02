@@ -49,7 +49,7 @@
       "db1872f9-9884-4f72-ad3d-fb2365936312": true,
       "a62647e7-d487-474e-a239-c518a9783708": true
     },
-    "coworkWebSearchEnabled": false,
+    "coworkWebSearchEnabled": true,
     "coworkModelAutoFallbackByAccount": {
       "db1872f9-9884-4f72-ad3d-fb2365936312": true,
       "a62647e7-d487-474e-a239-c518a9783708": true
@@ -225,6 +225,12 @@
       "epitaxy-auto-default-notice-seen.a62647e7-d487-474e-a239-c518a9783708": true,
       "epitaxy-auto-setup-band-seen.a62647e7-d487-474e-a239-c518a9783708": true,
       "epitaxy-auto-setup-snoozed-until.a62647e7-d487-474e-a239-c518a9783708": 1794765045351
-    }
+    },
+    "lateLaunchLoadsDisabledLatched": true,
+    "runRecordsToIntakeLatched": true,
+    "errorReportsToIntakeLatched": true,
+    "pageCodeCacheOffLatched": true,
+    "dnsRetrySoonerLatched": true,
+    "customShortcutsLatched": true
   }
 }
