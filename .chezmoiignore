@@ -16,6 +16,7 @@ Library
 .Brewfile
 .conductor
 .docker/config.json
+.docker/contexts
 .sprites/known_sprites.json
 .codex/config.toml
 .claude/settings.json
