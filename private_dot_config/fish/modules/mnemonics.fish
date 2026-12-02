@@ -179,6 +179,7 @@ abbr --add gwa "./gradlew assemble"
 abbr --add gwb "./gradlew build"
 abbr --add gwS "./gradlew spotlessApply"
 abbr --add gwt "./gradlew test"
+abbr --add gwr "./gradlew run"
 
 # Go
 abbr --add gor "go run"
