@@ -67,16 +67,6 @@
       "skillFolderHash": "94cd548883b7cd735ee0d2bdd723c68a212a0933",
       "installedAt": "2026-11-19T06:14:15.333Z",
       "updatedAt": "2026-11-24T20:53:18.148Z"
-    },
-    "git-twig": {
-      "source": "leostera/git-twig",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/leostera/git-twig.git",
-      "commit": "458b7130b6f024e286d45f5687b3f9cd7a083d47",
-      "skillPath": "crates/git-twig/skills/git-twig/SKILL.md",
-      "skillFolderHash": "aa83007444d44c9e6767ae13263c1fdd3cb7e74c",
-      "installedAt": "2026-11-24T20:51:37.365Z",
-      "updatedAt": "2026-11-24T20:51:37.365Z"
     }
   },
   "dismissed": {
