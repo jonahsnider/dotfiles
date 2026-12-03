@@ -13,6 +13,7 @@ abbr --add cha chezmoi apply
 abbr --add g git
 abbr --add ga "git add"
 abbr --add gA "git add -A"
+abbr --add gca "git commit --amend --no-edit"
 abbr --add gcm "git commit -m"
 abbr --add gp "git pull"
 abbr --add gP "git push"
