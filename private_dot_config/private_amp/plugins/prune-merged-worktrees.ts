@@ -1,22 +1,29 @@
 import type { PluginAPI } from '@ampcode/plugin'
 
 export const description =
-	'Removes Git worktrees and branches already merged into the default branch with Worktrunk. Runs when a thread starts and from the "Prune merged worktrees" command.'
+	'Removes Git worktrees and branches already merged into the default branch with Worktrunk. Runs when a thread starts in the primary checkout and from the "Prune merged worktrees" command.'
 
 interface Candidate {
 	branch: string | null
 	path: string | null
-	kind: 'worktree' | 'branch_only'
+	kind: 'current' | 'worktree' | 'stale_worktree' | 'branch_only'
 }
 
 export default function (amp: PluginAPI) {
 	const $ = amp.$
 
 	// Worktrunk skips worktrees with uncommitted changes, locked worktrees, and anything younger than a day.
-	async function prune(dryRun: boolean) {
+	async function prune(dryRun: boolean, { primaryOnly = false } = {}) {
 		const root = amp.system.workspaceRoot
 		if (!root) return []
 		const dir = amp.helpers.filePathFromURI(root)
+		if (primaryOnly) {
+			// Worktrunk skips the primary checkout but can remove the linked checkout it runs from.
+			const git = await $`git -C ${dir} rev-parse --is-inside-work-tree --path-format=absolute --git-dir --git-common-dir`
+			if (git.exitCode !== 0) return []
+			const [insideWorktree, gitDir, commonDir] = git.stdout.split(/\r?\n/)
+			if (insideWorktree !== 'true' || !gitDir || gitDir !== commonDir) return []
+		}
 		const result = dryRun
 			? await $`wt -C ${dir} step prune --format=json --dry-run`
 			: await $`wt -C ${dir} step prune --format=json`
@@ -25,12 +32,12 @@ export default function (amp: PluginAPI) {
 	}
 
 	function summarize(candidates: Candidate[]) {
-		const worktrees = candidates.filter((c) => c.kind === 'worktree').length
-		return `${worktrees} worktree(s) and ${candidates.length - worktrees} branch(es)`
+		const worktrees = candidates.filter((c) => c.kind !== 'branch_only').length
+		return `${worktrees} worktree(s) and ${candidates.length - worktrees} standalone branch(es)`
 	}
 
 	amp.on('session.start', async (_event, ctx) => {
-		const removed = await prune(false)
+		const removed = await prune(false, { primaryOnly: true })
 		if (removed.length) await ctx.ui.notify(`Pruned ${summarize(removed)} merged into the default branch.`)
 	})
 
