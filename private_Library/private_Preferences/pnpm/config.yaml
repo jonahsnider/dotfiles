@@ -1,6 +1,10 @@
 globalBinDir: /Users/jonah.snider/Library/pnpm/bin
 enableGlobalVirtualStore: true
 globalPackagesConfig:
+  skills:
+    dirs:
+      - .agents/skills
+      - .claude/skills
   permissions:
     '@getgrit/cli':
       build: true
@@ -14,3 +18,7 @@ globalPackagesConfig:
       build: true
     workerd:
       build: true
+    wpilib-simulator:
+      skills: [wpilib-simulator]
+    wpilog-parser:
+      skills: [analyze-wpilog]

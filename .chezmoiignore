@@ -8,6 +8,7 @@ tools
 
 {{ if ne .chezmoi.os "linux" }}
 .config/mise/conf.d/linux.toml
+.config/pnpm/config.yaml
 {{ end }}
 
 {{ if ne .chezmoi.os "darwin" }}

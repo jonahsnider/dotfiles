@@ -1,0 +1,10 @@
+globalPackagesConfig:
+  skills:
+    dirs:
+      - .agents/skills
+      - .claude/skills
+  permissions:
+    wpilib-simulator:
+      skills: [wpilib-simulator]
+    wpilog-parser:
+      skills: [analyze-wpilog]
