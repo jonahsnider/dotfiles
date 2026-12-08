@@ -29,7 +29,7 @@ For frameworks and libraries that are more situational:
 - Railway, for hosting apps that can't be serverless or DBs (likely Redis or PostgreSQL)
   - Use config-as-code until their infrastructure-as-code is out of beta
 - Cloudflare Workers, for hosting static frontends
-  - Prefer `cloudflare.config.ts` where possible https://developers.cloudflare.com/cf/projects/cloudflare-config/index.md
+  - Use `cloudflare.config.ts` to configure the project with the `cf` CLI https://developers.cloudflare.com/cf/projects/cloudflare-config/
     ```ts
     import { defineConfig } from "cf/config";
 
