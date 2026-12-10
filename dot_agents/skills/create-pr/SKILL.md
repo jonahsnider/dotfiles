@@ -20,3 +20,4 @@ Ignore the Linear info if the PR being created isn't part of work for Sanity.
   - Do not include testing or validation summaries unless explicitly requested
   - For complex PRs this may not be sufficient, including more info as-needed is okay
   - Generally though, less is more - the user can always expand the description afterwards
+  - If trying to follow a PR template, this advice still applies, leaving sections blank is fine
