@@ -29,6 +29,10 @@
 - A modern version of Node is installed, and can run TypeScript natively without any flags
   - Shell setup means that env vars should also be automatically parsed from .env, use `--env-file` otherwise
   - Use top level await instead of wrapping everything in a giant async function
+- Never use Amp portals on the Mac (the `mbp` runner), they don't work right
+  - When I need to look at something, give me the localhost URL if the dev server is already running
+  - Otherwise, give me the command to start it
+  - Starting a dev server for your own testing is still fine, just not through `amp orb service`
 - Use MCP servers and CLIs to interact with external platforms
   - If one needs to be added/installed, ask the user
   - Never use the browser for anything other than local development
