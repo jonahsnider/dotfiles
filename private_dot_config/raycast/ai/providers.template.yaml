@@ -21,6 +21,12 @@ providers:
     # Specify at least one api key if authentication is required.
     # Optional if authentication is not required or is provided elsewhere.
     # If individual models require separate api keys, then specify a separate `key` for each model's `provider`
+    #
+    # To keep a key out of this file, leave its value empty (`openrouter:`) and
+    # enter the key in Settings > AI > Custom Providers instead. Raycast stores it
+    # encrypted on this device and never syncs it. Until you do, requests go out
+    # without a key, and if the provider rejects them Raycast asks you to add it.
+    # A key written here always takes precedence.
     api_keys:
       openrouter: OPENROUTER_KEY
     # Optional additional parameters sent to the `/chat/completions` endpoint
@@ -68,8 +74,9 @@ providers:
   - id: vercel_ai_gateway
     name: Vercel AI Gateway
     base_url: https://ai-gateway.vercel.sh/v1
+    # Key slot without a value: enter the key in Settings > AI > Custom Providers.
     api_keys:
-      vercel: VERCEL_AI_GATEWAY_KEY
+      vercel:
     models:
       - id: anthropic/claude-sonnet-5
         name: "Claude Sonnet 5"
@@ -105,7 +112,8 @@ providers:
     # header with every request, e.g. for per-user attribution or quotas on a
     # shared gateway. Off unless explicitly set to true.
     # include_user_email: true
-    # No `api_keys` - authentication is provided by the LiteLLM config
+    # No `api_keys` - authentication is provided by the LiteLLM config.
+    # Requests go out without a key unless you add one in Settings > AI > Custom Providers.
     models:
       - id: anthropic/claude-sonnet-4-5-20250929
         name: "Claude Sonnet 4.5"
@@ -119,3 +127,51 @@ providers:
             supported: true
           tools:
             supported: true
+
+# Optional Raycast tools for models that declare `tools: supported: true`.
+# Without this block, custom provider models get no Raycast tools.
+# Remove a line (or set it to `false`) to turn that tool off.
+#
+# Each tool names the service that runs it:
+#   raycast     Raycast's servers, no extra key needed (Raycast Pro).
+#   custom      Your own gateway; set `url` to its endpoint (see below).
+#   tavily, exa, firecrawl, brave, perplexity   web_search with your API key.
+#   tavily, exa, firecrawl, jina                read_page with your API key
+#                                               (jina works without one, rate limited).
+# search_images and chart are only available through raycast.
+tools:
+  web_search: raycast
+  read_page: raycast
+  search_images: raycast
+  chart: raycast
+
+# Examples - replace the entries above to use your own services instead:
+#
+# tools:
+#   # One vendor for both web tools, sharing the key through a YAML anchor.
+#   web_search: &tavily
+#     provider: tavily
+#     api_key: TAVILY_KEY
+#     max_results: 10 # optional, up to 20
+#   read_page: *tavily
+#
+# tools:
+#   # A company gateway. Requests are POSTed as JSON with
+#   # `Authorization: Bearer <api_key>` when a key is set:
+#   #   web_search: { "query", "max_results", "country"? }
+#   #     -> { "results": [{ "url", "title", "content" }] }
+#   #   read_page: { "urls": ["https://..."], "format": "markdown" }
+#   #     -> { "results": [{ "url", "raw_content", "title"? }], "failed_results"?: [{ "url", "error" }] }
+#   web_search:
+#     provider: custom
+#     url: https://ai.example.com/web/search
+#     api_key: GATEWAY_KEY # optional
+#     headers: # optional extra headers
+#       X-Team: platform
+#     include_user_email: true # optional, sends X-User-Email
+#   read_page:
+#     provider: custom
+#     url: https://ai.example.com/web/extract
+#     api_key: GATEWAY_KEY
+#
+# Vendors also accept `base_url` to route through a proxy in front of the vendor's API.
