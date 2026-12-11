@@ -29,7 +29,8 @@
       "/Users/jonah.snider/programming/sanity"
     ],
     "remoteFolderConsentMemory": [
-      "/Users/jonah.snider/programming/sanity/aigro-split-studio"
+      "/Users/jonah.snider/programming/sanity/aigro-split-studio",
+      "/Users/jonah.snider/programming/sanity/cli"
     ],
     "remoteChatFolderGrants": {
       "ca7ed276-0fef-4de1-ba3a-8ebe51d041fc": {
@@ -38,6 +39,28 @@
         "folders": [
           "/Users/jonah.snider/programming/sanity/aigro-split-studio"
         ]
+      },
+      "157951b9-8844-439f-a590-62a3f839c123": {
+        "orgUuid": "70536e9b-4830-4565-8b77-c9881c354e7f",
+        "accountUuid": "db1872f9-9884-4f72-ad3d-fb2365936312",
+        "folders": [
+          "/Users/jonah.snider/programming/sanity/cli"
+        ]
+      }
+    },
+    "remoteChatFolderAccessReports": {
+      "157951b9-8844-439f-a590-62a3f839c123": {
+        "orgUuid": "70536e9b-4830-4565-8b77-c9881c354e7f",
+        "accountUuid": "db1872f9-9884-4f72-ad3d-fb2365936312",
+        "generation": 1796973877476,
+        "digest": "661bdInhOGgNG3sjNsPcIT",
+        "settled": true
+      }
+    },
+    "remoteFolderIdentities": {
+      "/Users/jonah.snider/programming/sanity/cli": {
+        "volumeUuid": "43B1C881-4FD6-439A-8043-9CF8FB72269C",
+        "inode": "7386110"
       }
     },
     "coworkLegacyRootGrantsPruned": true,
@@ -50,7 +73,7 @@
     "orgManagedBans": {
       "org": "70536e9b-4830-4565-8b77-c9881c354e7f",
       "bans": {},
-      "at": 1796920171250
+      "at": 1797022939386
     },
     "keptLaunchDiskLatched": "off",
     "keptLaunchLatchedOrganization": "dcf5ddfc-bef7-49ee-8a6b-f73602757d3e",
@@ -83,10 +106,10 @@
     "customShortcutsLatched": true,
     "directSaveLatched": true,
     "lateLaunchLoadsDisabledLatched": false,
-    "crashpadUploadLatched": false,
+    "crashpadUploadLatched": true,
     "errorReportsToIntakeLatched": true,
     "runRecordsToIntakeLatched": true,
-    "sidebarMode": "epitaxy",
+    "sidebarMode": "chat",
     "bypassPermissionsGateByAccount": {
       "db1872f9-9884-4f72-ad3d-fb2365936312": true,
       "a62647e7-d487-474e-a239-c518a9783708": true
@@ -96,6 +119,7 @@
       "db1872f9-9884-4f72-ad3d-fb2365936312": true,
       "a62647e7-d487-474e-a239-c518a9783708": true
     },
+    "askWhereToSaveDownloads": false,
     "remoteToolsDeviceName": "jonah-mbp-sanity",
     "ccRemoteControlDefaultEnabled": true,
     "epitaxyPrefs": {
@@ -112,10 +136,7 @@
           "colWeightsByMode": {},
           "rowSplit": 0.5,
           "draftNonce": 0,
-          "lastPrimaryCodeSession": {
-            "id": "local_661d0fd9-075f-42c0-8e4e-23f6ff911d4a",
-            "type": "local"
-          }
+          "lastPrimaryCodeSession": null
         },
         "version": 4
       },
