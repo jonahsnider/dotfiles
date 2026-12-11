@@ -69,6 +69,8 @@ extends = ":workspace"
 
 "~/.pkl/cache" = "write"
 
+"~/.devframe" = "write"
+
 [permissions.dev.network]
 enabled = true
 
