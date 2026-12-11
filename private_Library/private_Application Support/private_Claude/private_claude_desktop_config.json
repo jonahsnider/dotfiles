@@ -10,9 +10,7 @@
     "coworkPreferredBrowser": "built_in",
     "launchPreviewPersistedWorkspaces": [],
     "launchPreviewSessionScopedSessions": [],
-    "launchPreviewJarsToDelete": [
-      "persist:launch-preview-static"
-    ],
+    "launchPreviewJarsToDelete": [],
     "launchPreviewAllowedOrigins": [
       "http://spot.local:5800"
     ],
@@ -48,12 +46,13 @@
     "orgWorkAcrossAppsDisabled": false,
     "ccdScheduledTasksEnabled": true,
     "blockFocusWithoutPressLatched": true,
+    "compressIdleScriptsLatched": true,
     "orgManagedBans": {
       "org": "70536e9b-4830-4565-8b77-c9881c354e7f",
       "bans": {},
-      "at": 1796791138218
+      "at": 1796920171250
     },
-    "keptLaunchDiskLatched": "offline",
+    "keptLaunchDiskLatched": "off",
     "keptLaunchLatchedOrganization": "dcf5ddfc-bef7-49ee-8a6b-f73602757d3e",
     "keptLaunchEdgeAnsweredAt": 1796691641000,
     "keptLaunchCopyAnswers": {},
@@ -77,8 +76,10 @@
         "appVersion": "18.35363.2"
       }
     ],
+    "smallThreadCacheDisabledLatched": false,
     "largerThreadPoolLatched": true,
     "pageCodeCacheOffLatched": true,
+    "mappedScriptTextLatched": true,
     "customShortcutsLatched": true,
     "directSaveLatched": true,
     "lateLaunchLoadsDisabledLatched": false,
@@ -112,7 +113,7 @@
           "rowSplit": 0.5,
           "draftNonce": 0,
           "lastPrimaryCodeSession": {
-            "id": "local_493367ca-10eb-46e4-98de-5dfe624ed49d",
+            "id": "local_661d0fd9-075f-42c0-8e4e-23f6ff911d4a",
             "type": "local"
           }
         },
@@ -138,7 +139,7 @@
       "epitaxy-pr-create-mode": "compose",
       "claude-code-preferred-editor": "vscode",
       "dframe-code-sections": {
-        "a62647e7-d487-474e-a239-c518a9783708/dcf5ddfc-bef7-49ee-8a6b-f73602757d3e": {
+        "db1872f9-9884-4f72-ad3d-fb2365936312/70536e9b-4830-4565-8b77-c9881c354e7f": {
           "sections": [
             {
               "id": "pinned",
@@ -195,7 +196,7 @@
           "migratedFrom": 1,
           "prefsSeeded": true
         },
-        "db1872f9-9884-4f72-ad3d-fb2365936312/70536e9b-4830-4565-8b77-c9881c354e7f": {
+        "a62647e7-d487-474e-a239-c518a9783708/dcf5ddfc-bef7-49ee-8a6b-f73602757d3e": {
           "sections": [
             {
               "id": "pinned",
@@ -279,17 +280,11 @@
         1796702001873
       ],
       "epitaxy-silken-mitten-seen-cloud.db1872f9-9884-4f72-ad3d-fb2365936312": true,
-      "messages.railCompact.a62647e7-d487-474e-a239-c518a9783708": null,
-      "messages.notificationsChoice.v1.dcf5ddfc-bef7-49ee-8a6b-f73602757d3e.a62647e7-d487-474e-a239-c518a9783708": true,
       "epitaxy-silken-mitten-showings.a62647e7-d487-474e-a239-c518a9783708": [
         1796792438917
       ],
-      "until-signout.epitaxy-silken-mitten-picked.a62647e7-d487-474e-a239-c518a9783708": null,
       "epitaxy-silken-mitten-seen.a62647e7-d487-474e-a239-c518a9783708": true,
       "epitaxy-auto-setup-complete.a62647e7-d487-474e-a239-c518a9783708": true
-    },
-    "compressIdleScriptsLatched": true,
-    "mappedScriptTextLatched": true,
-    "smallThreadCacheDisabledLatched": true
+    }
   }
 }
