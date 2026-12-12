@@ -189,8 +189,8 @@ importers:
         specifier: 0.6.0
         version: 0.6.0
       '@bomb.sh/tab':
-        specifier: 0.0.23
-        version: 0.0.23
+        specifier: 0.0.24
+        version: 0.0.24
       '@clack/prompts':
         specifier: 1.9.0
         version: 1.9.0
@@ -249,8 +249,8 @@ packages:
   '@1password/sdk@0.6.0':
     resolution: {integrity: sha512-DepkV5h/qW0WtZIDrLJkBvbHnu+Fow80k0Ap3OJil+8C72EF7nRtHDmTgv8+HtQgohUf81k7D6MTw7mx9bR8qA==}
 
-  '@bomb.sh/tab@0.0.23':
-    resolution: {integrity: sha512-EEVg7jd4zpc0RJLI/pMCvJ3PKCF1NGcgH8eXaJOKnnQU9EzwYmOnvaIZUErd5t3sVIEzIrA+QGwTCaeTVlG1zA==}
+  '@bomb.sh/tab@0.0.24':
+    resolution: {integrity: sha512-H8u9G+1PcrTHs8pkbx9oXKrTcuDFWP9rHqan4WZkCzB5tEod94gggDrJoJpWBaJY7Wc+W9tJtgGfSvLZpv9gHQ==}
     hasBin: true
     peerDependencies:
       cac: ^6.7.14 || ^7.0.0
@@ -1468,7 +1468,7 @@ snapshots:
     dependencies:
       '@1password/sdk-core': 0.6.0
 
-  '@bomb.sh/tab@0.0.23': {}
+  '@bomb.sh/tab@0.0.24': {}
 
   '@clack/core@1.6.0':
     dependencies:
