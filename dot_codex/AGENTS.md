@@ -19,6 +19,18 @@
 - Bad tests are worse than no tests at all
 - Do not write change detector tests, ensure that any tests created are actually producing value and improving reliability
 - Not writing any tests is okay, just be mindful of the pros/cons of writing them
+- Always run the UI and inspect screenshots before finishing visual changes, even if I didn't ask for proof
+  - Use the project's existing previews and prefer Codex's built-in browser over `agent-browser`
+  - If a comparison would help, take screenshots before editing so you can show the same states and widths before and after
+  - Use `view_image` or the browser to check that each affected state looks right (ex. empty, loading, mobile)
+  - If something looks wrong, fix it and inspect a new screenshot
+  - If you can't run the UI, do the best check you can and mention what you couldn't verify
+- Embed the screenshots you inspected inline in the final response, one per line
+  - Label each state, show the default first and keep before/after pairs together
+  - Use a recording for motion
+  - Skip intermediate attempts and keep sensitive data out of captures
+- Only claim behavior you've actually tested, screenshots alone don't prove it works
+  - For interaction or accessibility changes with no visual impact, use DOM or accessibility checks and skip screenshots
 
 ## Tooling
 
