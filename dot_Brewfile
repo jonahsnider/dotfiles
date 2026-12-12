@@ -28,6 +28,8 @@ brew "pkgconf"
 brew "chezmoi"
 # Official command-line tool for CircleCI
 brew "circleci"
+# Official CLI for the Cloudflare API and developer platform
+brew "cloudflare-cli"
 # Cross-platform make
 brew "cmake"
 # Create and run Linux containers using lightweight virtual machines
