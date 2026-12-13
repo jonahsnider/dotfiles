@@ -1,6 +1,6 @@
 ---
 name: finalize
-description: Make finishing touches and polishes to a change before pushing/submitting for review.
+description: Make finishing touches and polishes to a change before pushing/submitting for review and publishing/shipping the changes.
 ---
 
 # Finalize
@@ -22,3 +22,12 @@ Delete or rework comments that add more noise rather than actually improving und
   - The comment is a changelog or historical note ("added", "now handles X", "without X")
 - Update or remove comments that have drifted from the code and no longer serve a purpose
 - Rework code where a rename or an extracted block makes the comment unnecessary
+
+## Shipping
+
+Once any final changes have been made (or are unnecessary), ship the feature. This typically means:
+
+- Commit to `main` or a feature branch
+  - Ask if you're unsure about which
+- Push the commit(s)
+- Watch CI
