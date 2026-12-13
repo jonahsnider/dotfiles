@@ -195,8 +195,8 @@ importers:
         specifier: 1.9.0
         version: 1.9.0
       '@fly/sprites':
-        specifier: 0.2.5
-        version: 0.2.5
+        specifier: 0.3.0
+        version: 0.3.0
       '@stricli/core':
         specifier: 1.3.0
         version: 1.3.0
@@ -281,8 +281,8 @@ packages:
   '@emnapi/wasi-threads@2.2.0':
     resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
 
-  '@fly/sprites@0.2.5':
-    resolution: {integrity: sha512-id76YKeJyPe+OrO6yDA/wlIgiKFrs7eBLp43/Da7NQpizBP306+238H8qGxVTLtIe+npeTjsKi33NV/ioXVfEw==}
+  '@fly/sprites@0.3.0':
+    resolution: {integrity: sha512-FNfOTjAvlR546J2kLMIjXPcad230J0ErfKYX7Lc/1sJ8DHtkKExu/k6HZYHGu0t4YT8s1gHwMkBZfdv7ppfULA==}
     engines: {node: '>=24.0.0'}
     bundledDependencies:
       - '@fly/client-signals'
@@ -1499,7 +1499,7 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
-  '@fly/sprites@0.2.5': {}
+  '@fly/sprites@0.3.0': {}
 
   '@jridgewell/resolve-uri@3.1.2': {}
 
