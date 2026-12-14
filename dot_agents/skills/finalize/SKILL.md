@@ -29,5 +29,6 @@ Once any final changes have been made (or are unnecessary), ship the feature. Th
 
 - Commit to `main` or a feature branch
   - Ask if you're unsure about which
+  - Use the `create-pr` skill if needed
 - Push the commit(s)
 - Watch CI
