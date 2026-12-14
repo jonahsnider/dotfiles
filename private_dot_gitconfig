@@ -69,6 +69,9 @@
 	enabled = true
 [push]
 	autoSetupRemote = false
+[hook "strip-own-signoff"]
+	event = commit-msg
+	command = perl -i -ne 'print unless /^Signed-off-by: Jonah Snider <jonah[@]jonahsnider[.]com>$/i'
 # Remove Claude co-author trailers that Claude adds despite being told not to
 [hook "strip-claude-coauthor"]
 	event = commit-msg
