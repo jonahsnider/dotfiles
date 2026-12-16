@@ -1,6 +1,6 @@
 ---
 name: writing-clearly-and-concisely
-description: Writing guidance to keep text (documentation, user interfaces, error messages, etc.) readable, natural, and coherent.
+description: Use when writing, editing, or reviewing user-facing text, including UI labels, tooltips, errors, CLI output, documentation, and release notes. Apply even when the text is a small part of a code change.
 ---
 
 # Writing Clearly and Concisely

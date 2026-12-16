@@ -6,6 +6,9 @@
   - Do not add unrequested features, refactors, or abstractions
   - When given an example API or pattern to follow, match its simplicity closely
   - If a simple approach would actually be worse longterm, suggest a more complex approach and explain why the increased scope is better
+- Before building something custom, check how similar features use existing components, libraries, and framework APIs
+- Before removing an apparent inconsistency, check whether it's intentional. Look at Git history if the reason isn't clear
+- When fixing a bug, check for the same cause elsewhere and flag related cases outside the requested scope
 - When working on a task, don't stop at planning or documentation, finish the implementation as well
   - If a plan is needed, keep it brief and move to code quickly unless the user explicitly asks for a plan only
 - Don't be afraid to challenge the user's assumptions
@@ -14,7 +17,15 @@
 - Do not create fallback/legacy behavior unless explicitly requested
   - Feel free to ask whether existing functionality should be preserved if it's not already implied by their request
 
+## Writing copy and docs
+
+- Use `writing-clearly-and-concisely` whenever you add or edit user-facing text, even a single label or error message in a code change
+- Also use `diataxis` when writing or restructuring documentation
+- Before handing off the change, review the final wording, including any text added during follow-up edits
+
 ## Testing
+
+- Check which other states, platforms, or permission levels the change affects and verify the relevant cases
 
 - Bad tests are worse than no tests at all
 - Do not write change detector tests, ensure that any tests created are actually producing value and improving reliability
