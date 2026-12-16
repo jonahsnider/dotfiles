@@ -27,6 +27,10 @@
 
 - Check which other states, platforms, or permission levels the change affects and verify the relevant cases
 
+- When fixing a recurring mistake, look for a deterministic way to prevent it
+  - Add a focused check when it fits the existing tooling and reliably distinguishes violations from valid cases. Prefer lint rules for code patterns, types for invalid states, and regression tests for behavior
+  - Verify the check catches the original mistake and accepts a valid example
+  - If enforcement needs broader changes or new tooling, suggest a specific check and explain the tradeoff
 - Bad tests are worse than no tests at all
 - Do not write change detector tests, ensure that any tests created are actually producing value and improving reliability
 - Not writing any tests is okay, just be mindful of the pros/cons of writing them
@@ -42,6 +46,13 @@
   - Skip intermediate attempts and keep sensitive data out of captures
 - Only claim behavior you've actually tested, screenshots alone don't prove it works
   - For interaction or accessibility changes with no visual impact, use DOM or accessibility checks and skip screenshots
+
+## Self-review
+
+- Before presenting code changes to the user, spawn one subagent and explicitly ask it to use `$self-review` at `~/.agents/skills/self-review/SKILL.md`
+  - Provide the original request, relevant context, change scope, and verification results
+  - Evaluate findings critically, fix valid issues, and rerun affected checks
+- Skip review-only tasks, documentation-only edits, formatting, and purely mechanical changes with no meaningful impact on behavior
 
 ## Tooling
 
