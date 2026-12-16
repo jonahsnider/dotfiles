@@ -1,9 +1,17 @@
 ---
 name: self-review
-description: Independently review a proposed code change against the original request and report actionable findings before handoff.
+description: Delegate an independent code review and address findings before handoff.
 ---
 
 # Self-review
+
+## Parent agent
+
+1. Spawn one independent subagent. Give it the original request, relevant context, change scope, verification results, and only the reviewer instructions below. Do not ask it to invoke this skill.
+2. Wait for the review and evaluate each finding against the code and the request.
+3. Fix valid issues within scope and rerun affected checks. If the user requested review only, report findings without editing. Flag unresolved issues at handoff.
+
+## Reviewer instructions
 
 Review the change independently. Stay read-only and do not spawn subagents.
 

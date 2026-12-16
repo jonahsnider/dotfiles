@@ -49,9 +49,7 @@
 
 ## Self-review
 
-- Before presenting code changes to the user, spawn one subagent and explicitly ask it to use `$self-review` at `~/.agents/skills/self-review/SKILL.md`
-  - Provide the original request, relevant context, change scope, and verification results
-  - Evaluate findings critically, fix valid issues, and rerun affected checks
+- Before presenting code changes to the user, invoke `$self-review` from `~/.agents/skills/self-review/SKILL.md`
 - Skip review-only tasks, documentation-only edits, formatting, and purely mechanical changes with no meaningful impact on behavior
 
 ## Tooling
