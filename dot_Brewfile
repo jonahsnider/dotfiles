@@ -192,8 +192,6 @@ brew "jonahsnider/tap/how"
 cask "1password-cli"
 # FRC log analysis tool
 cask "advantagescope"
-# Coding agent and development environment
-cask "amp-app"
 # CLI for the Claude Platform
 cask "anthropics/tap/ant", trusted: true
 # Menu bar app that automatically manages audio device priorities
@@ -241,6 +239,8 @@ cask "siliconscope"
 cask "slack-cli"
 # Command-line interface for Fly.io Sprites
 cask "sprites"
+# Minimal GUI for AI code agents
+cask "t3-code"
 # Mesh VPN based on WireGuard
 cask "tailscale-app"
 # JDK from the Eclipse Foundation (Adoptium)
