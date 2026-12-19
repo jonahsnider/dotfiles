@@ -242,31 +242,6 @@ abbr --add t3a "t3 app"
 # VS Code
 abbr --add c. "code ."
 
-# Sprites
-abbr --add sp "sprite"
-abbr --add spC "sprite create"
-abbr --add spD "sprite destroy"
-abbr --add spl "sprite list"
-abbr --add spi "sprite info"
-abbr --add spu "sprite use"
-abbr --add spU "sprite upgrade"
-abbr --add spc "sprite console"
-abbr --add spe "sprite exec"
-abbr --add spa "sprite attach"
-abbr --add sps "sprite sessions"
-abbr --add spsl "sprite sessions list"
-abbr --add spfp "sprite file pull"
-abbr --add spfP "sprite file push"
-abbr --add spcp "sprite checkpoint"
-abbr --add spcpc "sprite checkpoint create"
-abbr --add spcpl "sprite checkpoint list"
-abbr --add spr "sprite restore"
-
-# sprite_dev
-abbr --add sd sprite_dev
-abbr --add sdc "sprite_dev create"
-abbr --add sdu "sprite_dev upgrade"
-
 # hunk
 abbr --add h "hunk"
 abbr --add hd "hunk diff"

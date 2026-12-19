@@ -17,7 +17,6 @@ set -gx {{ $name }} {{ $value | shellQuote }}
 {{ end -}}
 set -gx NPMRC (cat ~/.npmrc)
 
-{{ if eq .chezmoi.os "darwin" -}}
 # Homebrew
 /opt/homebrew/bin/brew shellenv | source
 
@@ -29,22 +28,15 @@ set -gx HOMEBREW_NO_UPGRADE_QUIT_CASKS 1
 
 # Android Studio
 set -gx ANDROID_HOME "$HOME/Library/Android/sdk"
-{{ end -}}
 
 # pnpm
-{{ if eq .chezmoi.os "darwin" -}}
 set -gx PNPM_HOME "$HOME/Library/pnpm"
-{{ else -}}
-set -gx PNPM_HOME "$HOME/.local/share/pnpm"
-{{ end -}}
 set -gx PNPM_CONFIG_MANAGE_PACKAGE_MANAGER_VERSIONS false
 
 # Sanity Nix
 set -gx SANITY_NIX_PATH "$HOME/programming/sanity/sanity-nix-config"
-{{- if eq .chezmoi.os "darwin" }}
 
 # Docker
 # See https://github.com/railwayapp/railpack#getting-started
 set -gx BUILDKIT_HOST "docker-container://buildx_buildkit_socktainer"
 set -gx DOCKER_HOST (env -u DOCKER_HOST docker context inspect --format '{{ "{{.Endpoints.docker.Host}}" }}')
-{{- end }}

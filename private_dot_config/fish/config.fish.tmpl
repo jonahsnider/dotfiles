@@ -6,7 +6,6 @@ source $modules_dir/env.fish
 # Stage 2 - Depends on env
 source $modules_dir/path.fish
 
-{{ if eq .chezmoi.os "darwin" -}}
 # macOS tools
 fish_add_path -g /Applications
 fish_add_path /opt/homebrew/opt/libpq/bin
@@ -15,18 +14,15 @@ fish_add_path /opt/homebrew/opt/libpq/bin
 if not command -sq rex
     fish_add_path -g --append "$HOME/Library/Application Support/com.superlogical.rex/RexServer/Versions/Current/Rex Server.app/Contents/MacOS"
 end
-{{ end -}}
 
 fish_add_path --global --prepend "{{ .chezmoi.homeDir }}/programming/sanity/sanity-nix-config/.devenv/bin"
 mise activate fish | source
 
 # Stage 3 - Everything else
 source $modules_dir/mnemonics.fish
-{{ if ne .chezmoi.os "linux" -}}
 # 1Password plugins
 source ~/.config/op/plugins.sh
 
-{{ end -}}
 source $modules_dir/general.fish
 source $modules_dir/prompt.fish
 
@@ -36,7 +32,7 @@ test -f "{{ .chezmoi.homeDir }}/programming/sanity/mise-config/shell-hooks/loade
 
 # Kache shims need to take precedence over the paths added during startup.
 fish_add_path --path --move ~/.local/lib/kache/shims
-{{ if and (eq .chezmoi.os "darwin") (eq .chezmoi.arch "arm64") -}}
+{{ if eq .chezmoi.arch "arm64" -}}
 if test -z "$CARGO_TARGET_AARCH64_APPLE_DARWIN_RUNNER"
     set -gx CARGO_TARGET_AARCH64_APPLE_DARWIN_RUNNER 'kache test-runner'
 else

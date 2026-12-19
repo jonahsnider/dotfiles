@@ -10,6 +10,9 @@
 .config/amp/plugins/prune-merged-worktrees.ts
 .config/amp/AGENTS.md
 .config/amp/settings.json
+.local/bin/sprite_hold
+.config/fish/functions/sprite_dev.fish
+.config/fish/completions/sprite_dev.fish
 .config/fish/functions/sprite_create.fish
 .config/fish/functions/sprite_upgrade.fish
 .config/fish/completions/sprite_create.fish
@@ -18,11 +21,9 @@
 .config/fish/completions/gel.fish
 .modal.toml
 .local/bin/op-env
-{{ if eq .chezmoi.os "darwin" }}
 Library/Application Support/lazyreno
 .orbstack/config/docker.json
 Library/Application Support/com.mitchellh.ghostty/config
-{{ end }}
 programming/sanity/CLAUDE.md
 programming/team581/CLAUDE.md
 programming/sanity/mise.toml

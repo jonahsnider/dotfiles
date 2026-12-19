@@ -17,23 +17,10 @@ jobs:
       - name: Checkout Git repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
-      - uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3
-        with:
-          working-directory: tools/sprite
-          cache: true
-
       - wait-all:
 
       - name: Fix formatting
         run: fish_indent --write ./**/*.fish
-
-      - run: pnpm format:fix
-        working-directory: tools/sprite
-        continue-on-error: true
-
-      - run: pnpm lint:fix
-        working-directory: tools/sprite
-        continue-on-error: true
 
       - name: Run autofix.ci
         uses: autofix-ci/action@c5b2d67aa2274e7b5a18224e8171550871fc7e4a # v1

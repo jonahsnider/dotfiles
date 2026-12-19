@@ -63,7 +63,6 @@ extends = ":workspace"
 
 "~/Library/Application Support/com.vercel.cli" = "write"
 
-"~/.sprites" = "write"
 
 "~/.gradle" = "write"
 

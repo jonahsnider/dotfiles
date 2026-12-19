@@ -9,8 +9,6 @@ port_attempts = 1
 [settings.general]
 mise = true
 
-{{ if eq .chezmoi.os "darwin" -}}
 [settings.boot]
 # Keep launchd independent of Homebrew's versioned Cellar paths.
 executable = "/opt/homebrew/bin/pitchfork"
-{{ end -}}

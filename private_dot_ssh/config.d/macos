@@ -1,14 +1,3 @@
-Host *.sprite
-	User sprite
-	IdentityFile ~/.ssh/sprite-proxy
-	IdentityAgent none
-	IdentitiesOnly yes
-	BatchMode yes
-	StrictHostKeyChecking accept-new
-	ProxyCommand /bin/sh -c 'exec /opt/homebrew/bin/sprite proxy --ssh -s "${1%%.sprite}"' sh %h
-	ServerAliveInterval 30
-	ServerAliveCountMax 3
-
 Host spot.local 10.5.81.11
 	User team581
 	IdentityFile ~/programming/team581/spot/nix/maintenance_ed25519
