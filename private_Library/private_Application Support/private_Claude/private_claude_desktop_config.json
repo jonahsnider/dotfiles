@@ -73,7 +73,7 @@
     "orgManagedBans": {
       "org": "70536e9b-4830-4565-8b77-c9881c354e7f",
       "bans": {},
-      "at": 1797022939386
+      "at": 1797892920583
     },
     "keptLaunchDiskLatched": "off",
     "keptLaunchLatchedOrganization": "dcf5ddfc-bef7-49ee-8a6b-f73602757d3e",
@@ -107,8 +107,6 @@
     "directSaveLatched": true,
     "lateLaunchLoadsDisabledLatched": false,
     "crashpadUploadLatched": true,
-    "errorReportsToIntakeLatched": true,
-    "runRecordsToIntakeLatched": true,
     "sidebarMode": "chat",
     "bypassPermissionsGateByAccount": {
       "db1872f9-9884-4f72-ad3d-fb2365936312": true,
@@ -174,7 +172,9 @@
                 "metadata": false,
                 "emptyGroups": false,
                 "sideChats": false,
-                "slack": true
+                "slack": true,
+                "terminal": true,
+                "allRows": false
               },
               "collapsed": false,
               "shown": true
@@ -191,7 +191,9 @@
                 "metadata": false,
                 "emptyGroups": false,
                 "sideChats": false,
-                "slack": true
+                "slack": true,
+                "terminal": true,
+                "allRows": false
               },
               "collapsed": true,
               "shown": false
@@ -208,7 +210,9 @@
                 "metadata": false,
                 "emptyGroups": false,
                 "sideChats": false,
-                "slack": true
+                "slack": true,
+                "terminal": true,
+                "allRows": false
               },
               "collapsed": false,
               "shown": true
@@ -231,7 +235,9 @@
                 "metadata": false,
                 "emptyGroups": false,
                 "sideChats": false,
-                "slack": true
+                "slack": true,
+                "terminal": true,
+                "allRows": false
               },
               "collapsed": false,
               "shown": true
@@ -248,7 +254,9 @@
                 "metadata": false,
                 "emptyGroups": false,
                 "sideChats": false,
-                "slack": true
+                "slack": true,
+                "terminal": true,
+                "allRows": false
               },
               "collapsed": true,
               "shown": false
@@ -265,7 +273,9 @@
                 "metadata": false,
                 "emptyGroups": false,
                 "sideChats": false,
-                "slack": true
+                "slack": true,
+                "terminal": true,
+                "allRows": false
               },
               "collapsed": false,
               "shown": true
@@ -306,6 +316,8 @@
       ],
       "epitaxy-silken-mitten-seen.a62647e7-d487-474e-a239-c518a9783708": true,
       "epitaxy-auto-setup-complete.a62647e7-d487-474e-a239-c518a9783708": true
-    }
+    },
+    "macOneProcessLatched": true,
+    "freeWindowBuffersLatched": true
   }
 }
