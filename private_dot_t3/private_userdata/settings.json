@@ -64,6 +64,41 @@
       "defaultModelSelection": {
         "instanceId": "codex",
         "model": "gpt-6.3-astra"
+      },
+      "providerInstances": {
+        "codex_e7d09e00-a591-4b16-8ee0-69f4cfb6a802": {
+          "enabled": false
+        },
+        "codex": {
+          "enabled": true
+        }
+      }
+    },
+    "06372a3a-a9df-4ea4-86f9-0ed8ba6b385c": {
+      "providerInstances": {
+        "codex": {
+          "enabled": true
+        },
+        "codex_e7d09e00-a591-4b16-8ee0-69f4cfb6a802": {
+          "enabled": false
+        }
+      }
+    },
+    "cb21ffb8-11de-487d-a375-619a32ee480e": {
+      "providerInstances": {
+        "codex_e7d09e00-a591-4b16-8ee0-69f4cfb6a802": {
+          "enabled": false
+        },
+        "codex": {
+          "enabled": true
+        }
+      }
+    },
+    "28c03682-0bca-4658-8318-82ce33fe0415": {
+      "providerInstances": {
+        "codex": {
+          "enabled": true
+        }
       }
     }
   },
@@ -123,7 +158,13 @@
     "codex": {
       "driver": "codex",
       "displayName": "Work Codex",
-      "usageAccess": "allowed"
+      "usageAccess": "allowed",
+      "enabled": false,
+      "config": {
+        "setupMode": "existing",
+        "homePath": "/Users/jonah.snider/.codex",
+        "shadowHomePath": "/Users/jonah.snider/.codex-t3/work"
+      }
     },
     "claudeAgent": {
       "driver": "claudeAgent",
@@ -136,7 +177,9 @@
       "enabled": true,
       "usageAccess": "allowed",
       "config": {
-        "setupMode": "managed"
+        "setupMode": "existing",
+        "homePath": "/Users/jonah.snider/.codex",
+        "shadowHomePath": "/Users/jonah.snider/.codex-t3/personal"
       }
     },
     "claudeAgent_work_claude": {
