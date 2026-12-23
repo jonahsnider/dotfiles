@@ -11,11 +11,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Install Fish shell
-        uses: fish-shop/install-fish-shell@cfb62e5dbce0a757330639ba20444601dd671cf6 # v2
+        uses: fish-shop/install-fish-shell@v2.1.41
         background: true
 
       - name: Checkout Git repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@v7.0.1
 
       - wait-all:
 
@@ -23,4 +23,4 @@ jobs:
         run: fish_indent --write ./**/*.fish
 
       - name: Run autofix.ci
-        uses: autofix-ci/action@c5b2d67aa2274e7b5a18224e8171550871fc7e4a # v1
+        uses: autofix-ci/action@v1.3.4

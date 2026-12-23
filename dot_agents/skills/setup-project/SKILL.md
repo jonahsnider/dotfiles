@@ -20,6 +20,7 @@ For a full audit, go through the list in order, since there are some dependencie
 7. Testing -> `references/testing.md`
 8. CI -> `references/github-actions.md`
    - CI autofix -> `references/autofix-ci.md`
+9. Lock all GitHub Actions dependencies -> [Lock dependencies](references/github-actions.md#lock-dependencies)
 
 For frameworks and libraries that are more situational:
 

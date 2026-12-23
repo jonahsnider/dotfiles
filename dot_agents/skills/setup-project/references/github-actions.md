@@ -3,6 +3,17 @@
 Use GitHub Actions for CI.
 Prefer one `ci.yml` workflow with several jobs in it (or for monorepos, maybe a single `build-and-test` job)
 
+## Lock dependencies
+
+After creating or updating all workflows, including autofix.ci and any release workflows, run these commands from the repository root.
+
+```sh
+gh actions-lock
+gh actions-lock --verify
+```
+
+Review the version tags in the workflows and the commit SHAs in `.github/workflows/actions.lock`. If the user requests a commit, include both the workflows and the lockfile.
+
 ## Example CI
 
 ```yaml
