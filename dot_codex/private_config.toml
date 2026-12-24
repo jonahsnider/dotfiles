@@ -103,6 +103,7 @@ composer-predictions-enabled = true
 migratedFollowUpQueueToSteer = false
 worktree-upstream-refresh-mode = "best-effort"
 primary-number-shortcut-target = "sidebar"
+accessibilityHighContrast = "system"
 
 [desktop.open-in-target-preferences]
 global = "vscode"
@@ -168,8 +169,8 @@ NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = ""
 NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = ""
 NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE = ""
 BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
-BROWSER_USE_CODEX_APP_VERSION = "26.1215.61830"
-NODE_REPL_TRUSTED_SERVICES = '{"browser":"/Users/jonah.snider/.codex/plugins/cache/openai-bundled/browser/26.1215.61830/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
+BROWSER_USE_CODEX_APP_VERSION = "26.1218.51550"
+NODE_REPL_TRUSTED_SERVICES = '{"browser":"/Users/jonah.snider/.codex/plugins/cache/openai-bundled/browser/26.1218.51550/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
 SKY_CUA_SERVICE_PATH = "/Users/jonah.snider/.codex/computer-use/Codex Computer Use.app"
 CODEX_CLI_PATH = "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
 NODE_REPL_LAZY_TRUSTED_WORKER = "0"
@@ -650,6 +651,15 @@ trust_level = "trusted"
 trust_level = "trusted"
 
 [projects."/Users/jonah.snider/programming/diy-hoot-parser"]
+trust_level = "trusted"
+
+[projects."/Users/jonah.snider/programming/ctre-packslip"]
+trust_level = "trusted"
+
+[projects."/Users/jonah.snider/programming/frcsoftware.org"]
+trust_level = "trusted"
+
+[projects."/Users/jonah.snider/programming/sanity/growthbook"]
 trust_level = "trusted"
 
 [tui]
