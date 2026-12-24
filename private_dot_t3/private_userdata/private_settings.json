@@ -37,13 +37,34 @@
   "fastWorktreeCheckout": true,
   "enableProviderUpdateChecks": false,
   "defaultAutoPull": true,
+  "projectScriptOverrides": {
+    "63c32aa0-1899-44c9-a504-c267e489c5f7": [
+      {
+        "id": "configure",
+        "name": "Configure",
+        "command": "./scripts/setup-worktree.sh \"$T3CODE_PROJECT_ROOT\"",
+        "icon": "configure",
+        "runOnWorktreeCreate": true,
+        "stopOnSettle": true,
+        "async": false
+      },
+      {
+        "id": "run-studio",
+        "name": "Run Studio",
+        "command": "pnpm --dir studio dev",
+        "icon": "play",
+        "runOnWorktreeCreate": false,
+        "stopOnSettle": true
+      }
+    ]
+  },
   "defaultModelSelection": {
     "instanceId": "codex_e7d09e00-a591-4b16-8ee0-69f4cfb6a802",
     "model": "gpt-6.3-astra"
   },
   "fallbackModelSelection": {
     "instanceId": "claudeAgent_work_claude",
-    "model": "claude-opus-5-5",
+    "model": "claude-opus-5-6",
     "options": [
       {
         "id": "effort",
@@ -54,6 +75,25 @@
   "defaultRuntimeMode": "auto",
   "projectSettingsOverrides": {
     "63c32aa0-1899-44c9-a504-c267e489c5f7": {
+      "defaultProjectScripts": [
+        {
+          "id": "configure",
+          "name": "Configure",
+          "command": "./scripts/setup-worktree.sh \"$T3CODE_PROJECT_ROOT\"",
+          "icon": "configure",
+          "runOnWorktreeCreate": true,
+          "stopOnSettle": true,
+          "async": false
+        },
+        {
+          "id": "run-studio",
+          "name": "Run Studio",
+          "command": "pnpm --dir studio dev",
+          "icon": "play",
+          "runOnWorktreeCreate": false,
+          "stopOnSettle": true
+        }
+      ],
       "providerInstances": {
         "claudeAgent": {
           "enabled": true
@@ -69,6 +109,12 @@
         "codex_e7d09e00-a591-4b16-8ee0-69f4cfb6a802": {
           "enabled": false
         },
+        "claudeAgent_work_claude": {
+          "enabled": false
+        },
+        "claudeAgent": {
+          "enabled": true
+        },
         "codex": {
           "enabled": true
         }
@@ -81,6 +127,12 @@
         },
         "codex_e7d09e00-a591-4b16-8ee0-69f4cfb6a802": {
           "enabled": false
+        },
+        "claudeAgent": {
+          "enabled": true
+        },
+        "claudeAgent_work_claude": {
+          "enabled": false
         }
       }
     },
@@ -91,6 +143,12 @@
         },
         "codex": {
           "enabled": true
+        },
+        "claudeAgent": {
+          "enabled": true
+        },
+        "claudeAgent_work_claude": {
+          "enabled": false
         }
       }
     },
@@ -98,6 +156,25 @@
       "providerInstances": {
         "codex": {
           "enabled": true
+        },
+        "claudeAgent": {
+          "enabled": true
+        }
+      }
+    },
+    "9e8ca57b-581c-4f43-b849-1130aa831799": {
+      "providerInstances": {
+        "codex": {
+          "enabled": true
+        },
+        "codex_e7d09e00-a591-4b16-8ee0-69f4cfb6a802": {
+          "enabled": false
+        },
+        "claudeAgent": {
+          "enabled": true
+        },
+        "claudeAgent_work_claude": {
+          "enabled": false
         }
       }
     }
@@ -134,32 +211,24 @@
     }
   ],
   "disabledAgentMcpServers": [
-    "incident_io"
+    "incident_io",
+    "sanity-internal",
+    "sanity_local"
   ],
   "sidebarAutoSettleOnMerge": false,
   "defaultThreadEnvMode": "worktree",
   "addProjectBaseDirectory": "~/programming",
   "textGenerationModelSelection": {
-    "instanceId": "codex",
-    "model": "gpt-6-luna",
-    "options": [
-      {
-        "id": "reasoningEffort",
-        "value": "medium"
-      },
-      {
-        "id": "serviceTier",
-        "value": "default"
-      }
-    ]
+    "instanceId": "codex_e7d09e00-a591-4b16-8ee0-69f4cfb6a802",
+    "model": "gpt-6-luna"
   },
   "branchNamingMode": "semantic",
   "providerInstances": {
     "codex": {
       "driver": "codex",
       "displayName": "Work Codex",
-      "usageAccess": "allowed",
       "enabled": false,
+      "usageAccess": "allowed",
       "config": {
         "setupMode": "existing",
         "homePath": "/Users/jonah.snider/.codex",
@@ -169,6 +238,7 @@
     "claudeAgent": {
       "driver": "claudeAgent",
       "displayName": "Work Claude",
+      "enabled": false,
       "usageAccess": "allowed"
     },
     "codex_e7d09e00-a591-4b16-8ee0-69f4cfb6a802": {
@@ -249,6 +319,14 @@
       "transport": {
         "type": "http",
         "url": "https://www.superlogical.com/rex/community-mcp",
+        "headers": []
+      }
+    },
+    "braintrust": {
+      "enabled": true,
+      "transport": {
+        "type": "http",
+        "url": "https://api.braintrust.dev/mcp",
         "headers": []
       }
     }
