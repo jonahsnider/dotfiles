@@ -208,14 +208,6 @@ url = "https://www.superlogical.com/rex/community-mcp"
 [mcp_servers.sanity-internal]
 url = "https://mcp.sanity.tools/mcp"
 
-[mcp_servers.tauri]
-command = "mcp-server-tauri"
-args = ["--help"]
-
-[mcp_servers.doglog]
-command = "/usr/local/bin/doglog"
-args = ["mcp"]
-
 [mcp_servers.firegoat]
 enabled = true
 url = "https://firegoat.ai/mcp"
