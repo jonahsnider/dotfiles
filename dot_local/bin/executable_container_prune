@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+
+# df reports available space in KiB. Skip cleanup at 30 GiB or above.
+available=$(df -kP "$HOME" | awk 'NR == 2 {print $4}')
+[ "$available" -lt $((30 * 1024 * 1024)) ] || exit 0
+
+# Apple Container reports reclaimable image space in bytes.
+usage=$(container system df --format json)
+reclaimable=$(printf '%s\n' "$usage" | jq -er '.images.reclaimable | numbers')
+if [ "$reclaimable" -ge 5000000000 ]; then
+    container image prune -a
+fi

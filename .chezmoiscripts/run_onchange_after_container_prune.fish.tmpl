@@ -1,0 +1,14 @@
+#!/usr/bin/env fish
+
+# LaunchAgent config hash: {{ include "private_Library/LaunchAgents/com.jonahsnider.container-prune.plist" | sha256sum }}
+set -l domain gui/(id -u)
+set -l label com.jonahsnider.container-prune
+
+if launchctl print "$domain/$label" &>/dev/null
+    launchctl bootout "$domain/$label"; or exit 1
+    for attempt in (seq 20)
+        launchctl print "$domain/$label" &>/dev/null; or break
+        sleep 0.5
+    end
+end
+launchctl bootstrap "$domain" "$HOME/Library/LaunchAgents/$label.plist"
