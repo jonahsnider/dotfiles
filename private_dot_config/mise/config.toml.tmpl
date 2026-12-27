@@ -1,5 +1,6 @@
 [tools]
 age = "latest"
+arbitre = { version = "latest", workflow = "release-v3.yaml" }
 bun = "latest"
 fnox = "latest"
 gh = "latest"
@@ -12,7 +13,6 @@ gh = "latest"
   "macos",
 ], asset_pattern = "*.vsix", format = "raw", bin = "wpilib.vsix", postinstall = 'code --install-extension "$MISE_TOOL_INSTALL_PATH/wpilib.vsix" --force' }
 go = "latest"
-jactionlint = { version = "latest", workflow = "release.yaml" }
 java = "temurin-25"
 # The portless service's launchd plist points at a specific node install
 node = { version = "26", postinstall = '{{ .chezmoi.homeDir }}/.local/bin/portless_service_sync "$MISE_TOOL_INSTALL_PATH/bin/node"' }
