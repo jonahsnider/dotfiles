@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Codex replaces T3 Code's symlink to this cache with a regular file, which stops T3 Code from starting the provider.
+  Delete the regular file so T3 Code can link it again. Remove this agent once https://github.com/pingdotgg/t3code/issues/26811 is fixed.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.jonahsnider.codex-cloud-config-cache</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/find</string>
+    <string>/Users/jonah.snider/.codex-t3/work</string>
+    <string>/Users/jonah.snider/.codex-t3/personal</string>
+    <string>-maxdepth</string>
+    <string>1</string>
+    <string>-name</string>
+    <string>cloud-config-bundle-cache.json</string>
+    <string>-type</string>
+    <string>f</string>
+    <string>-delete</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>WatchPaths</key>
+  <array>
+    <string>/Users/jonah.snider/.codex-t3/work</string>
+    <string>/Users/jonah.snider/.codex-t3/personal</string>
+  </array>
+</dict>
+</plist>
