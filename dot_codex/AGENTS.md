@@ -49,7 +49,7 @@
 
 ## Self-review
 
-- Before presenting code changes to the user, invoke `$self-review` from `~/.agents/skills/self-review/SKILL.md`
+- Before presenting code changes to the user, use `$self-review` from `~/.agents/skills/self-review/SKILL.md` to spawn one reviewer without conversation history and wait for its findings
 - Skip review-only tasks, documentation-only edits, formatting, and purely mechanical changes with no meaningful impact on behavior
 
 ## Tooling
