@@ -1,0 +1,10 @@
+#!/usr/bin/awk -f
+
+BEGIN { size = "storage.size=4096" }
+/^storage\.size=/ {
+    if (!found) print size
+    found = 1
+    next
+}
+{ print }
+END { if (!found) print size }
