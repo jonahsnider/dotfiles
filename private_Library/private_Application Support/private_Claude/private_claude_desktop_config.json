@@ -69,11 +69,10 @@
     "orgWorkAcrossAppsDisabled": false,
     "ccdScheduledTasksEnabled": true,
     "blockFocusWithoutPressLatched": true,
-    "compressIdleScriptsLatched": true,
     "orgManagedBans": {
       "org": "70536e9b-4830-4565-8b77-c9881c354e7f",
       "bans": {},
-      "at": 1797892920583
+      "at": 1798496294078
     },
     "keptLaunchDiskLatched": "off",
     "keptLaunchLatchedOrganization": "dcf5ddfc-bef7-49ee-8a6b-f73602757d3e",
@@ -102,8 +101,8 @@
     "smallThreadCacheDisabledLatched": false,
     "largerThreadPoolLatched": true,
     "pageCodeCacheOffLatched": true,
-    "mappedScriptTextLatched": true,
     "customShortcutsLatched": true,
+    "macOneProcessLatched": true,
     "directSaveLatched": true,
     "lateLaunchLoadsDisabledLatched": false,
     "crashpadUploadLatched": true,
@@ -317,7 +316,6 @@
       "epitaxy-silken-mitten-seen.a62647e7-d487-474e-a239-c518a9783708": true,
       "epitaxy-auto-setup-complete.a62647e7-d487-474e-a239-c518a9783708": true
     },
-    "macOneProcessLatched": true,
-    "freeWindowBuffersLatched": true
+    "sharedBrowserByDefaultLatched": true
   }
 }
