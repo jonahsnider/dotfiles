@@ -1,6 +1,7 @@
 AGENTS.md
 README.md
 .env
+**/.DS_Store
 renovate.json
 tools
 .config/op/dotfiles.env
