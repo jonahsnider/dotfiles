@@ -25,10 +25,10 @@ Delete or rework comments that add more noise rather than actually improving und
 
 ## Shipping
 
-Once any final changes have been made (or are unnecessary), ship the feature. This typically means:
+Follow the user's instructions and the repository's workflow. Otherwise, use the Git remote and project context to choose the default.
 
-- Commit to `main` or a feature branch
-  - Ask if you're unsure about which
-  - Use the `create-pr` skill if needed
-- Push the commit(s)
-- Watch CI
+- For side projects, commit directly to `main`.
+- For work projects, commit to a feature branch. Use the `create-pr` skill if a pull request is needed.
+- If you can't tell which applies, ask before committing.
+
+Push the commits and watch CI.
