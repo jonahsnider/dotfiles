@@ -139,6 +139,11 @@ diffAdded = "#40c977"
 diffRemoved = "#fa423e"
 skill = "#ad7bf9"
 
+[desktop.daybreak-enabled]
+accountId = "01d54bfe-59b6-4377-b887-4633dec17d1f"
+userId = "user-E8dbhbsVCzHs6wbVZGKVpmAp"
+enabled = false
+
 [marketplaces.openai-bundled]
 source_type = "local"
 source = "/Users/jonah.snider/.codex/.tmp/bundled-marketplaces/openai-bundled"
@@ -659,6 +664,8 @@ theme = "dracula"
 session_picker_view = "comfortable"
 screen_reader_detection_done = true
 resume_cwd = "current"
+recap_2026_seen = true
+fullscreen_transcript = true
 
 [tui.model_availability_nux]
 "gpt-5.5" = 4
