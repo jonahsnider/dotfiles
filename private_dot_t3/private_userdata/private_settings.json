@@ -1,10 +1,6 @@
 {
   "favorites": [
     {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5"
-    },
-    {
       "provider": "codex",
       "model": "gpt-6.3-astra"
     },
@@ -13,16 +9,16 @@
       "model": "gpt-6.3-astra"
     },
     {
-      "provider": "claudeAgent_work_claude",
-      "model": "claude-opus-5-5"
-    },
-    {
       "provider": "claudeAgent",
       "model": "claude-opus-5-6"
     },
     {
       "provider": "claudeAgent_work_claude",
       "model": "claude-opus-5-6"
+    },
+    {
+      "provider": "opencode",
+      "model": "vercel/moonshotai/kimi-k3.1-pro"
     }
   ],
   "storageCleanup": {
@@ -68,7 +64,7 @@
     "options": [
       {
         "id": "effort",
-        "value": "high"
+        "value": "medium"
       }
     ]
   },
@@ -96,14 +92,24 @@
       ],
       "providerInstances": {
         "claudeAgent": {
-          "enabled": true
+          "enabled": false
         }
       }
     },
     "3e0d6e27-e508-4456-89f5-50d6555662ae": {
       "defaultModelSelection": {
         "instanceId": "codex",
-        "model": "gpt-6.3-astra"
+        "model": "gpt-6.3-astra",
+        "options": [
+          {
+            "id": "reasoningEffort",
+            "value": "medium"
+          },
+          {
+            "id": "cyberAccessProgram",
+            "value": "standard"
+          }
+        ]
       },
       "providerInstances": {
         "codex_e7d09e00-a591-4b16-8ee0-69f4cfb6a802": {
@@ -210,6 +216,7 @@
       "time": "09:00"
     }
   ],
+  "threadGroupsEnabled": true,
   "disabledAgentMcpServers": [
     "incident_io",
     "sanity-internal",
@@ -231,7 +238,6 @@
       "usageAccess": "allowed",
       "config": {
         "setupMode": "existing",
-        "homePath": "/Users/jonah.snider/.codex",
         "shadowHomePath": "/Users/jonah.snider/.codex-t3/work"
       }
     },
@@ -248,7 +254,6 @@
       "usageAccess": "allowed",
       "config": {
         "setupMode": "existing",
-        "homePath": "/Users/jonah.snider/.codex",
         "shadowHomePath": "/Users/jonah.snider/.codex-t3/personal"
       }
     },
@@ -256,6 +261,12 @@
       "driver": "claudeAgent",
       "displayName": "match13 Claude",
       "enabled": true,
+      "usageAccess": "allowed"
+    },
+    "opencode": {
+      "driver": "opencode",
+      "displayName": "OpenCode",
+      "enabled": false,
       "usageAccess": "allowed"
     }
   },
