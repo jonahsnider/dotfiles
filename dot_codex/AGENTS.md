@@ -49,8 +49,19 @@
 
 ## Self-review
 
-- Before presenting code changes to the user, use `$self-review` from `~/.agents/skills/self-review/SKILL.md` to spawn one reviewer without conversation history and wait for its findings
-- Skip review-only tasks, documentation-only edits, formatting, and purely mechanical changes with no meaningful impact on behavior
+Skip review-only tasks, documentation-only edits, formatting, and purely mechanical changes with no meaningful impact on behavior.
+
+Before presenting code changes, spawn one new reviewer without conversation history. With `spawn_agent`, set `fork_turns: "none"` explicitly. Only the reviewer reads the skill.
+
+Use this prompt verbatim, replacing only the placeholders. Include any proposal the user approved by reference. Omit your implementation summary, file list, suggested focus areas, suspected bugs, and verification results.
+
+> Use `$self-review` at `~/.agents/skills/self-review/SKILL.md`.
+>
+> [User request and clarifications verbatim, including any approved proposal]
+>
+> [Worktree path and Git base]
+
+Wait for the reviewer. Evaluate each finding against the request and the code, fix valid issues within scope, rerun affected checks, and flag unresolved issues at handoff.
 
 ## Tooling
 
