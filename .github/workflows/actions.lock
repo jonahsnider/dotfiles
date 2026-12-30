@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/autofix.yml':
         - 'actions/checkout@v7.0.1'
         - 'autofix-ci/action@v1.3.4'
-        - 'fish-shop/install-fish-shell@v2.1.41'
+        - 'fish-shop/install-fish-shell@v2.1.42'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -18,8 +18,8 @@ dependencies:
         commit: 'sha1-c5b2d67aa2274e7b5a18224e8171550871fc7e4a'
         owner_id: 114818642
         repo_id: 544055925
-    'fish-shop/install-fish-shell@v2.1.41':
-        ref: 'v2.1.41'
-        commit: 'sha1-cfb62e5dbce0a757330639ba20444601dd671cf6'
+    'fish-shop/install-fish-shell@v2.1.42':
+        ref: 'v2.1.42'
+        commit: 'sha1-3166f600016fd7836f00c1f0532086a6004087a5'
         owner_id: 84642226
         repo_id: 828031081
