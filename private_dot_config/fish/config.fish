@@ -15,7 +15,7 @@ if not command -sq rex
     fish_add_path -g --append "$HOME/Library/Application Support/com.superlogical.rex/RexServer/Versions/Current/Rex Server.app/Contents/MacOS"
 end
 
-fish_add_path --global --prepend "{{ .chezmoi.homeDir }}/programming/sanity/sanity-nix-config/.devenv/bin"
+fish_add_path --global --prepend "$HOME/programming/sanity/sanity-nix-config/.devenv/bin"
 mise activate fish | source
 
 # Stage 3 - Everything else
@@ -26,16 +26,14 @@ source ~/.config/op/plugins.sh
 source $modules_dir/general.fish
 source $modules_dir/prompt.fish
 
-{{- if joinPath .chezmoi.homeDir "programming/sanity/mise-config/shell-hooks/loaded.fish" | lstat }}
-test -f "{{ .chezmoi.homeDir }}/programming/sanity/mise-config/shell-hooks/loaded.fish"; and source "{{ .chezmoi.homeDir }}/programming/sanity/mise-config/shell-hooks/loaded.fish"
-{{- end }}
+test -f "$HOME/programming/sanity/mise-config/shell-hooks/loaded.fish"; and source "$HOME/programming/sanity/mise-config/shell-hooks/loaded.fish"
 
 # Kache shims need to take precedence over the paths added during startup.
 fish_add_path --path --move ~/.local/lib/kache/shims
-{{ if eq .chezmoi.arch "arm64" -}}
-if test -z "$CARGO_TARGET_AARCH64_APPLE_DARWIN_RUNNER"
-    set -gx CARGO_TARGET_AARCH64_APPLE_DARWIN_RUNNER 'kache test-runner'
-else
-    set -gx CARGO_TARGET_AARCH64_APPLE_DARWIN_RUNNER $CARGO_TARGET_AARCH64_APPLE_DARWIN_RUNNER
+if test (uname -m) = arm64
+    if test -z "$CARGO_TARGET_AARCH64_APPLE_DARWIN_RUNNER"
+        set -gx CARGO_TARGET_AARCH64_APPLE_DARWIN_RUNNER 'kache test-runner'
+    else
+        set -gx CARGO_TARGET_AARCH64_APPLE_DARWIN_RUNNER $CARGO_TARGET_AARCH64_APPLE_DARWIN_RUNNER
+    end
 end
-{{ end -}}
