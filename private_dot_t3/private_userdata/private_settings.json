@@ -21,6 +21,48 @@
       "model": "vercel/moonshotai/kimi-k3.1-pro"
     }
   ],
+  "providerModelPreferences": {
+    "claudeAgent_work_claude": {
+      "hiddenModels": [
+        "claude-sonnet-5-6",
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "claude-fable-5-2",
+        "claude-fable-5-1",
+        "claude-fable-5",
+        "claude-opus-5",
+        "claude-opus-4-8",
+        "claude-opus-4-7",
+        "claude-opus-4-6",
+        "claude-opus-4-5",
+        "claude-sonnet-5",
+        "claude-sonnet-4-6",
+        "claude-haiku-5-5",
+        "claude-haiku-4-5"
+      ],
+      "modelOrder": []
+    },
+    "claudeAgent": {
+      "hiddenModels": [
+        "claude-sonnet-5-6",
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "claude-fable-5-2",
+        "claude-fable-5-1",
+        "claude-fable-5",
+        "claude-opus-5",
+        "claude-opus-4-8",
+        "claude-opus-4-7",
+        "claude-opus-4-6",
+        "claude-opus-4-5",
+        "claude-sonnet-5",
+        "claude-sonnet-4-6",
+        "claude-haiku-5-5",
+        "claude-haiku-4-5"
+      ],
+      "modelOrder": []
+    }
+  },
   "storageCleanup": {
     "worktreeAfterDays": 14,
     "worktreeSettledAfterDays": 14,
@@ -92,6 +134,9 @@
       ],
       "providerInstances": {
         "claudeAgent": {
+          "enabled": false
+        },
+        "codex": {
           "enabled": false
         }
       }
@@ -183,6 +228,36 @@
           "enabled": false
         }
       }
+    },
+    "014fd3a4-8864-485f-87b7-9a6672d85f5a": {
+      "providerInstances": {
+        "codex": {
+          "enabled": false
+        },
+        "claudeAgent": {
+          "enabled": false
+        }
+      }
+    },
+    "cfb578a9-d103-4867-8285-ab42808bce2c": {
+      "providerInstances": {
+        "codex": {
+          "enabled": false
+        },
+        "claudeAgent": {
+          "enabled": false
+        }
+      }
+    },
+    "ee6e2e2b-7ef6-4d5a-a244-157356625c6e": {
+      "providerInstances": {
+        "codex": {
+          "enabled": false
+        },
+        "claudeAgent": {
+          "enabled": false
+        }
+      }
     }
   },
   "projectSettingsFolded": true,
@@ -234,7 +309,7 @@
     "codex": {
       "driver": "codex",
       "displayName": "Work Codex",
-      "enabled": false,
+      "enabled": true,
       "usageAccess": "allowed",
       "config": {
         "setupMode": "existing",
@@ -244,7 +319,7 @@
     "claudeAgent": {
       "driver": "claudeAgent",
       "displayName": "Work Claude",
-      "enabled": false,
+      "enabled": true,
       "usageAccess": "allowed"
     },
     "codex_e7d09e00-a591-4b16-8ee0-69f4cfb6a802": {
