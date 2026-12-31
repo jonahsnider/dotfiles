@@ -1,5 +1,10 @@
 # AGENTS.md
 
+## Model selection
+
+For design, UI, and frontend tasks, switch the current thread to Claude Opus 5.6 using `t3_thread_configure`.
+Otherwise, don't change model/agent.
+
 ## Writing code
 
 - Keep changes simple, minimal impact and prefer lower complexity whenever possible
