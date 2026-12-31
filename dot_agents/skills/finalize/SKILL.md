@@ -32,3 +32,8 @@ Follow the user's instructions and the repository's workflow. Otherwise, use the
 - If you can't tell which applies, ask before committing.
 
 Push the commits and watch CI.
+
+## Session cleanup
+
+If everything finished successfully and the user doesn't need any notification, use `t3_thread_organize` to settle the thread.
+Skip this if something went wrong or the user needs to follow-up on something.
