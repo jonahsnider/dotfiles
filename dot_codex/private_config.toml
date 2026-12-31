@@ -204,12 +204,6 @@ args = ["mcp"]
 cwd = "."
 enabled = false
 
-[mcp_servers.fly]
-url = "https://mcp.fly.io"
-
-[mcp_servers.superlogical]
-url = "https://www.superlogical.com/rex/community-mcp"
-
 [mcp_servers.sanity-internal]
 url = "https://mcp.sanity.tools/mcp"
 

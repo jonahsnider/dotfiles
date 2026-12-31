@@ -400,14 +400,6 @@
         "headers": []
       }
     },
-    "superlogical": {
-      "enabled": true,
-      "transport": {
-        "type": "http",
-        "url": "https://www.superlogical.com/rex/community-mcp",
-        "headers": []
-      }
-    },
     "braintrust": {
       "enabled": true,
       "transport": {
