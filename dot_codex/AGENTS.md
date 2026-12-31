@@ -2,7 +2,8 @@
 
 ## Model selection
 
-For design, UI, and frontend tasks, switch the current thread to Claude Opus 5.6 using `t3_thread_configure`.
+For design, UI, and frontend tasks, use Claude Opus 5.6.
+If the whole task is frontend focused, stop and ask the user to switch the model.
 Otherwise, don't change model/agent.
 
 ## Writing code
